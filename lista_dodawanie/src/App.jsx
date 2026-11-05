@@ -4,9 +4,7 @@ import ListaZadan from "./lista";
 
 function App() {
     return (
-        <div>
             <ListaZadan />
-        </div>
     );
 }
 

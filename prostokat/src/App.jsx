@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import './App.css'
-import ColorPicker from './prostokat'
+import ColorPicker from './ColorPicker'
 
 function App() {
   const [count, setCount] = useState(0)
