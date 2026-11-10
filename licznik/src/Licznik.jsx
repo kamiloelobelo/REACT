@@ -1,18 +1,15 @@
 import { useState } from 'react'
 
 function Licznik(props) {
-    var [liczba, setTitle] = useState(props.liczba);
+    var [liczba, setLiczba] = useState(props.liczba);
     function zwieksz() {
-        liczba += 1;
-        setTitle(liczba)
+        setLiczba(liczba + 1)
     }
     function zmniejsz() {
-        liczba -= 1;
-        setTitle(liczba)
+        setLiczba(liczba - 1)
     }
     function reset() {
-        liczba = 0;
-        setTitle(liczba)
+        setLiczba(0)
     }
 
     return (
