@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import './App.css'
-import ListaZadan from "./lista";
+import ListaZadan from "./ListaZadan";
 
 function App() {
     return (
