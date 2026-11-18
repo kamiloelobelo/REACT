@@ -1,10 +1,10 @@
-import { useState } from 'react'
-import './App.css'
-import ListaZadan from "./ListaZadan";
+import Ramka from "./Ramka";
 
 function App() {
     return (
-            <ListaZadan />
+        <div>
+            <Ramka />
+        </div>
     );
 }
 
