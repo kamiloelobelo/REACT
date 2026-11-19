@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-function InputForm(){
+function Input(){
     const [enteredInput, setEnteredInput] = useState('');
 
     function inputChangeHandler(event){
@@ -22,4 +22,4 @@ function InputForm(){
     )
 }
 
-export default InputForm;
+export default Input;

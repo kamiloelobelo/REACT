@@ -1,12 +1,12 @@
 import { useState } from 'react'
-import InputForm from './form'
+import Input from './Input'
 import './App.css'
 
 function App() {
 
   return (
     <div>
-      <InputForm/>
+      <Input/>
     </div>
   )
 }
