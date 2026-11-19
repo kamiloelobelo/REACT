@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 
-function ListaZadan() {
+function Lista() {
     const [zadania, setZadania] = useState([
         "Zjeść jabłko",
         "Zrobić herbatę",
@@ -48,4 +48,4 @@ function ListaZadan() {
     );
 }
 
-export default ListaZadan;
+export default Lista;

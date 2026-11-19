@@ -1,10 +1,10 @@
 import { useState } from 'react'
 import './App.css'
-import ListaZadan from "./lista";
+import Lista from "./Lista";
 
 function App() {
     return (
-            <ListaZadan />
+            <Lista/>
     );
 }
 
