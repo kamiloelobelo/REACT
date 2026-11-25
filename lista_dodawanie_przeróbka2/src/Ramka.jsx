@@ -23,16 +23,19 @@ function Ramka() {
 
             <Formularz dodaj={dodajZadanie} />
 
-            <ul>
-                
-                {zadania.map((zadanie, index) => (
-                    <Wpis
-                        key={index}
-                        tekst={zadanie}
-                        usun={() => usunZadanie(index)}
-                    />
-                ))}
-            </ul>
+            {zadania.length === 0 ? (
+                <p>No content</p>
+            ) : (
+                <ul>
+                    {zadania.map((zadanie, index) => (
+                        <Wpis
+                            Key={index}
+                            tekst={zadanie}
+                            usun={() => usunZadanie(index)}
+                        />
+                    ))}
+                </ul>
+            )}
         </div>
     );
 }
