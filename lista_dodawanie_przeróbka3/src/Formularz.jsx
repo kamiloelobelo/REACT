@@ -11,7 +11,7 @@ function Formularz(props) {
     }
 
     return (
-        <div>
+        <div className="formularz">
             <input
                 type="text"
                 placeholder="Dodaj nowe zadanie"

@@ -1,16 +1,18 @@
 function Wpis(props) {
     return (
-        <li>
+        <li className="wpis">
             {props.tekst}{" "}
-            <button onClick={props.gora}>
-                <p>▲</p>
-            </button>
-            <button onClick={props.dol}>
-                <p>▼</p>
-            </button>
-            <button onClick={props.usun}>
-                <p>🗑</p>
-            </button>
+            <div className="przyciski">
+                <button onClick={props.gora} disabled={props.disabledGora}>
+                    <p>▲</p>
+                </button>
+                <button onClick={props.dol} disabled={props.disabledDol}>
+                    <p>▼</p>
+                </button>
+                <button onClick={props.usun}>
+                    <p>🗑</p>
+                </button>
+            </div>
         </li>
     );
 }

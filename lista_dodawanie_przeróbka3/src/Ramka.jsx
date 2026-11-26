@@ -18,7 +18,7 @@ function Ramka() {
     }
 
     return (
-        <div>
+        <div className="ramka">
             <h1>Lista Zadań</h1>
 
             <Formularz dodaj={dodajZadanie} />
@@ -29,10 +29,13 @@ function Ramka() {
                 <ul>
                     {zadania.map((zadanie, index) => (
                         <Wpis
-                            Key={index}
+                            key={index}
                             tekst={zadanie}
                             usun={() => usunZadanie(index)}
+                            disabledGora={index === 0}
+                            disabledDol={index === zadania.length - 1}
                         />
+
                     ))}
                 </ul>
             )}
