@@ -19,6 +19,9 @@ function Formularz(props) {
                 onChange={(e) => setTekst(e.target.value)}
             />
 
+            <input type="checkbox" id="checkbox" />
+            <label htmlFor="checkbox">&#9888;</label>
+
             <button onClick={dodaj}>
                 Dodaj
             </button>
