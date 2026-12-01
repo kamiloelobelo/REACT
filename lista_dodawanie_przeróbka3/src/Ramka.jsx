@@ -3,14 +3,16 @@ import Formularz from "./Formularz";
 import Wpis from "./Wpis";
 
 function Ramka() {
+    
     const [zadania, setZadania] = useState([
-        "Zjeść jabłko",
-        "Zrobić herbatę",
-        "Wynieść śmieci"
+        {"tekst": "Zjeść jabłko", czerwony: false},
+        {"tekst": "Zrobić herbatę", czerwony: false},
+        {"tekst": "Wynieść śmieci", czerwony: false}
     ]);
+    const [czerwony, setCzerwony] = useState(false);
 
-    function dodajZadanie(tekst) {
-        setZadania([...zadania, tekst]);
+    function dodajZadanie(tekst, czerwony) {
+        setZadania([...zadania, { tekst, czerwony }]);
     }
 
     function usunZadanie(index) {
@@ -21,7 +23,7 @@ function Ramka() {
         <div className="ramka">
             <h1>Lista Zadań</h1>
 
-            <Formularz dodaj={dodajZadanie} />
+            <Formularz dodaj={dodajZadanie} czerwony={czerwony} setCzerwony={setCzerwony} />
 
             {zadania.length === 0 ? (
                 <p>No content</p>
@@ -30,7 +32,8 @@ function Ramka() {
                     {zadania.map((zadanie, index) => (
                         <Wpis
                             key={index}
-                            tekst={zadanie}
+                            tekst={zadanie.tekst}
+                            czerwony={zadanie.czerwony}
                             usun={() => usunZadanie(index)}
                             disabledGora={index === 0}
                             disabledDol={index === zadania.length - 1}

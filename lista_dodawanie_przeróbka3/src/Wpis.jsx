@@ -1,7 +1,9 @@
 function Wpis(props) {
     return (
         <li className="wpis">
-            {props.tekst}{" "}
+            <span className={props.czerwony ? "czerwony" : ""}>
+                {props.tekst}
+            </span>
             <div className="przyciski">
                 <button onClick={props.gora} disabled={props.disabledGora}>
                     <p>▲</p>

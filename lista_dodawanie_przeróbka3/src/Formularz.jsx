@@ -2,10 +2,11 @@ import { useState } from "react";
 
 function Formularz(props) {
     const [tekst, setTekst] = useState("");
+    const [czerwony, setCzerwony] = useState(props.czerwony);
 
     function dodaj() {
         if (tekst.trim() !== "") {
-            props.dodaj(tekst);
+            props.dodaj(tekst, czerwony);
             setTekst("");
         }
     }
@@ -19,7 +20,7 @@ function Formularz(props) {
                 onChange={(e) => setTekst(e.target.value)}
             />
 
-            <input type="checkbox" id="checkbox" />
+            <input type="checkbox" id="checkbox" checked={czerwony} onChange={(e) => setCzerwony(e.target.checked)} />
             <label htmlFor="checkbox">&#9888;</label>
 
             <button onClick={dodaj}>
