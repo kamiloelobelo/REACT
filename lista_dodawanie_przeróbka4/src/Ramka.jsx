@@ -76,8 +76,7 @@ function Ramka() {
 
             {overlayVisible && (
                 <Overlay
-                    tekst="Nie można dodać pustego zadania!"
-                    onClose={() => setOverlayVisible(false)}
+                    tekst="Nie można dodać pustego zadania!" onClose={() => setOverlayVisible(false)}
                 />
             )}
         </div>
