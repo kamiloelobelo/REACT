@@ -2,17 +2,19 @@ import { useState } from "react";
 
 function Formularz(props) {
     const [tekst, setTekst] = useState("");
-    const [czerwony, setCzerwony] = useState(props.czerwony);
+    const [czerwony, setCzerwony] = useState(false);
 
     function dodaj() {
-        if (tekst.trim() !== "") {
+        if (tekst.trim() === "") {
+            props.pokazBlad();
+        } else {
             props.dodaj(tekst, czerwony);
             setTekst("");
         }
     }
 
     return (
-        <div className="formularz">
+        <div>
             <input
                 type="text"
                 placeholder="Dodaj nowe zadanie"
@@ -20,12 +22,13 @@ function Formularz(props) {
                 onChange={(e) => setTekst(e.target.value)}
             />
 
-            <input type="checkbox" id="checkbox" checked={czerwony} onChange={(e) => setCzerwony(e.target.checked)} />
-            <label htmlFor="checkbox">&#9888;</label>
+            <input
+                type="checkbox"
+                checked={czerwony}
+                onChange={(e) => setCzerwony(e.target.checked)}
+            />
 
-            <button onClick={dodaj}>
-                Dodaj
-            </button>
+            <button onClick={dodaj}>Dodaj</button>
         </div>
     );
 }
